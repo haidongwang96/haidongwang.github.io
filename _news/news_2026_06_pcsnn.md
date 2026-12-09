@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper **PC-SNN: Predictive Coding-based Local Hebbian Plasticity Learning in Spiking Neural Networks** is published in *Neurocomputing*! ([arXiv](https://arxiv.org/abs/2211.15386))
+Our paper **PC-SNN: Predictive Coding-based Local Hebbian Plasticity Learning in Spiking Neural Networks** is published in *Neurocomputing*! ([ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0925231226008180))
