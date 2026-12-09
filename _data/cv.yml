@@ -1,0 +1,62 @@
+cv:
+  name: Haidong Wang (王海东)
+  label: Ph.D. Student in Intelligent Systems Engineering
+  email: wanghd26@mail2.sysu.edu.cn
+  location: Sun Yat-sen University, China
+  image: ""
+  summary: Ph.D. student at the School of Intelligent Systems Engineering, Sun Yat-sen University, researching event cameras, RGB-event sensor fusion, neuromorphic computing, and robotics.
+
+  social_networks:
+    - network: GitHub
+      username: haidongwang96
+
+  sections:
+    Education:
+      - institution: Sun Yat-sen University
+        location: China
+        url: https://ise.sysu.edu.cn/index.htm
+        area: Intelligent Systems Engineering
+        studyType: Ph.D. Student
+        start_date: 2024-09
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Renxin Zhong"
+          - "Research Focus: Event-based vision, RGB-event multi-modal perception, intelligent transportation systems, and robotics"
+
+      - institution: University of South Dakota
+        location: Vermillion, SD, USA
+        url: https://www.usd.edu/
+        area: Computer Science
+        studyType: M.S.
+        start_date: 2017-09
+        end_date: 2019-12
+        highlights:
+          - "Advisor: Dr. KC Santosh"
+          - "Focused on computer vision, machine learning, and pattern recognition"
+
+      - institution: University of South Dakota
+        location: Vermillion, SD, USA
+        url: https://www.usd.edu/
+        area: Computer Science
+        studyType: B.S.
+        start_date: 2013-09
+        end_date: 2017-05
+
+    Experience:
+      - company: Harbin Institute of Technology (Shenzhen)
+        position: Research Assistant
+        location: Shenzhen, China
+        start_date: 2022
+        end_date: 2024
+        summary: Conducted research on spiking neural networks, predictive coding, and event-based visual perception.
+        highlights:
+          - "Advisor: Prof. Xiaogang Xiong"
+
+    Research Interests:
+      - name: Computer Vision & Robotics
+        keywords:
+          - Event Cameras
+          - RGB-Event Sensor Fusion
+          - Nighttime Highway Perception
+          - Spiking Neural Networks
+          - UAV Vision-and-Language Navigation

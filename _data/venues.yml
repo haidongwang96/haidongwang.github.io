@@ -1,0 +1,23 @@
+"IROS":
+  url: https://ieeexplore.ieee.org/
+  color: "#00629b"
+
+"EMNLP":
+  url: https://aclanthology.org/
+  color: "#00369f"
+
+"Neurocomputing":
+  url: https://www.sciencedirect.com/journal/neurocomputing
+  color: "#007a5a"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"Benchmark":
+  url: https://haidongwang96.github.io/evhw/
+  color: "#6b21a8"
+
+"ICARCV":
+  url: https://ieeexplore.ieee.org/
+  color: "#0f766e"

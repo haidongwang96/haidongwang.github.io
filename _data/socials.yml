@@ -1,0 +1,10 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: wanghd26@mail2.sysu.edu.cn # your email address
+scholar_userid: SZW-82wAAAAJ # your Google Scholar ID
+github_username: haidongwang96 # your GitHub user name
+# cv_pdf: /assets/pdf/cv.pdf # uncomment once you place your CV PDF in assets/pdf/
+# orcid_id: # your ORCID ID
+# x_username: # your X handle
+# linkedin_username: # your LinkedIn user name
