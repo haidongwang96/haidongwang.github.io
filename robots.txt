@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://haidongwang96.github.io/haidongwang.github.io/sitemap.xml
