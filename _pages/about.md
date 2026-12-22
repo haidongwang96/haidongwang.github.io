@@ -32,6 +32,6 @@ I am a Ph.D. student at the [School of Intelligent Systems Engineering](https://
 
 My research interests lie in **computer vision**, **robotics**, and **intelligent transportation systems**, with a primary focus on **event cameras**, **RGB-event multi-modal sensor fusion**, **neuromorphic computing (spiking neural networks)**, and **embodied UAV navigation**.
 
-Before joining Sun Yat-sen University, I worked as a Research Assistant at **Harbin Institute of Technology (Shenzhen)**, advised by [Prof. Xiaogang Xiong](https://faculty.hitsz.edu.cn/xiongxiaogang). I received my Bachelor's and Master's degrees in Computer Science from the **University of South Dakota** (USA), advised by Dr. KC Santosh.
+Before joining Sun Yat-sen University, I worked as a Research Assistant at **Harbin Institute of Technology (Shenzhen)**, advised by [Prof. Xiaogang Xiong](https://faculty.hitsz.edu.cn/xiongxiaogang). I received my Bachelor's and Master's degrees in Computer Science from the **University of South Dakota** (USA), advised by [Dr. KC Santosh](https://scholar.google.com/citations?user=luPx18QAAAAJ&hl=en).
 
 You can reach me at `wanghd26 [at] mail2.sysu.edu.cn` or `wanghaidong3629 [at] gmail.com`.
