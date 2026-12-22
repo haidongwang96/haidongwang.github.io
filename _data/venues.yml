@@ -2,6 +2,10 @@
   url: https://ieeexplore.ieee.org/
   color: "#00629b"
 
+"RA-L":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369
+  color: "#00629b"
+
 "EMNLP":
   url: https://aclanthology.org/
   color: "#00369f"
